@@ -26,7 +26,17 @@
 
 ## Q.セレクトボックスの値を選択したい
 
-- findElementでselect要素を取得し、sendKeysで選択したいoptionのvalueを指定します
+- findElementでselect要素を取得し、sendKeysで選択したいoptionのvalueを指定します。
 ~~~
 driver.findElement(By.name("birth_year_list")).sendKeys("2014(平成26)");
+~~~
+
+## Q.findElement等のタイムアウト時間を指定したい。
+
+~~~
+  @Override
+  protected void setUp() {
+    driver = ADUtil.getDriver();
+    driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS);
+  }
 ~~~
