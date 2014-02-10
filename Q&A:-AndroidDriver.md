@@ -26,3 +26,9 @@
     clickElement(By.cssSelector(".button-a"));
   }
 ~~~
+
+## セレクトボックスの値を選択する
+
+~~~
+driver.findElement(By.name("birth_year_list")).sendKeys("2014(平成26)");
+~~~
