@@ -7,6 +7,10 @@
 - 座標のずれの問題を防ぐには、executeScriptを使ってクリックイベントを発生させます。
 
 ~~~
+  public void clickElement(By by) throws InterruptedException {
+    clickElement(driver.findElement(by));
+  }
+
   public void clickElement(WebElement element) throws InterruptedException {
     ADUtil.printTraceLog(element);
     String script = ""
