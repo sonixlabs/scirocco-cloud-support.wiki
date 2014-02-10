@@ -1,10 +1,10 @@
 ## ボタンクリックが失敗する
 
-### 原因
+#### 原因
 - これはdriver.findElement()で取得した要素の座標と、端末上に表示されている実際の要素の座標がずれてしまうのが原因です。特に、テスト対象のWebサイトがスマートフォン用に最適化されていない場合に多く発生します。
 
-### 対策
-- 座標のずれの影響を無くすため、以下のように、executeScriptを使って、クリックイベントを発生させます。
+##### 対策
+- 座標のずれの影響を無くすため、executeScriptを使ってクリックイベントを発生させます。
 
 ~~~
   public void clickElement(WebElement element) throws InterruptedException {
