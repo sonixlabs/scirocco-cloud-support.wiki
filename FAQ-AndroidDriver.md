@@ -31,7 +31,7 @@
 driver.findElement(By.name("birth_year_list")).sendKeys("2014(平成26)");
 ~~~
 
-## Q.findElement等のタイムアウト時間を指定したい。
+## Q.findElement等のタイムアウト時間を指定したい
 
 ~~~
   @Override
