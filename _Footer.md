@@ -1,1 +1,1 @@
-<div style="text-align:center"><a href="http://www.scirocco-cloud.com/"><img src="http://www.scirocco-cloud.com/ja/images/scirocco-cloud.png" alt="sciroccoCLOUD"></a></div>
+<div style="text-align:center"><a href="http://www.scirocco-cloud.com/"><img src="http://www.scirocco-cloud.com/ja/images/scirocco-cloud.png" alt="sciroccoCLOUD"></img></a></div>
