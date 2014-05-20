@@ -1,0 +1,1 @@
+<h1 id="logo"><a href="/"><img src="http://www.scirocco-cloud.com/ja/images/scirocco-cloud.png" alt="sciroccoCLOUD"></a></h1>
