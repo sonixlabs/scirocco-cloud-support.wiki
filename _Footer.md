@@ -1,1 +1,1 @@
-<img src="http://www.scirocco-cloud.com/ja/images/scirocco-cloud.png" alt="sciroccoCLOUD">
+test
