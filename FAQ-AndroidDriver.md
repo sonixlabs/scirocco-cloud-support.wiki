@@ -40,3 +40,30 @@ driver.findElement(By.name("birth_year_list")).sendKeys("2014(平成26)");
     driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS);
   }
 ~~~
+
+## Q.新規ウィンドウで開かれたページを操作・キャプチャしたい
+
+~~~
+// 現在AndroidDriverが操作対象としているウィンドウのハンドルを取得
+String currentHandle = driver.getWindowHandle();
+
+// 新規ウィンドウが開くリンクをクリック
+driver.findElement(By.cssSelector("a[target='_blank']")).click();
+Thread.sleep(3000);
+
+// AndroidDriverが操作可能な全ウィンドウのハンドルを取得
+Set<String> handles = driver.getWindowHandles();
+for (String handle : handles) {
+  // 新しいウィンドウは現在のウィンドウと別のハンドルを持っているため、
+  // ハンドルの異なるウィンドウを調べてswitchToで操作対象を切り替える
+  if (! handle.equals(currentHandle)) {
+    driver.switchTo().window(handle);
+    Thread.sleep(1000);
+    break;
+  }
+}
+
+// 新規ウィンドウのスクリーンショットを取得
+ADUtil.getScreenShot();
+~~~
+
