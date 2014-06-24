@@ -5,9 +5,7 @@ SciroccoDriver for Androidは、Android向けのテスト自動化ライブラ�
 
 # 事前準備
 
-## Permission
-
-SciroccoDriverでテストをするためには、アプリのInternet permissionを有効にする必要が有ります
+* SciroccoDriverでテストをするためには、アプリのInternet permissionを有効にする必要が有ります
 
 ~~~
 <permission  android:name="android.permission.INTERNET"></permission>
