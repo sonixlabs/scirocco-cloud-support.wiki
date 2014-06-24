@@ -3,6 +3,14 @@
 SciroccoDriver for Androidは、Android向けのテスト自動化ライブラリの一つです。
 [calabash](https://github.com/calabash/calabash-android)と同様のAPIでテストコードを記述することが出来ます。
 
+# 注意事項
+
+SciroccoDriverでテストをするためには、アプリのInternet permissionを有効にする必要が有ります
+
+~~~
+<permission  android:name="android.permission.INTERNET"></permission>
+~~~
+
 # API
 
 ## General
