@@ -14,6 +14,8 @@ Javaバージョン: 6
 
 また、注意点として、Android4.4以上ではテストが動作しません。
 
+[リファレンス](http://www.scirocco-cloud.com/ja/pdf/trying_to_test_appium_driver.pdf)
+
 #### ■バージョン2
 テストクラス作成のダイアログからバージョン2を選択したときに作成されます。
 動作環境は以下の通りです。
