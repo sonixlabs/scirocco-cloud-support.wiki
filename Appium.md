@@ -1,12 +1,23 @@
 ## Appium
 
+----
+
+### 概要
+
 [Appium](http://appium.io)はモバイルアプリ(Android/iOSなどのネイティブ・Web・ハイブリッドアプリ)を対象としたオープンソースのテスト自動化フレームワークです。
 
 複数のプログラミング言語向けにAPIが提供されており、使い慣れた言語でテストコードを記述することができます。
 
 APIは[Selenium WebDriver](http://www.storklab.com/seleniumhq.org/docs/03_webdriver.html)ベースとなっているため、WebDriverの知識を活用することができ、また他のWebDriverベースのライブラリへも比較的容易にコードを移植することが可能です。
 
+----
+
+### SciroccoCloudにおけるサポート状況
+前述の通りAppiumでは複数の言語に対応したAPIが提供されていますが、Scirocco Cloudでは、このうちJava向けのAPIをサポートしています。
+
 <!--
+Scirocco Cloud上で提供しているAppiumは独自にバージョニングされており、それぞれ実行環境などが異なります。
+
 ### バージョン
 ----
 #### ■バージョン1
@@ -21,6 +32,8 @@ Javaバージョン: 6
 ```
 
 また、注意点として、Android4.4以上ではテストが動作しません。
+
+----
 
 ### リファレンス
 
@@ -37,6 +50,8 @@ Javaバージョン: 7
 テスティングフレームワーク: JUnit4(4.11)
 ```
 -->
+
+----
 
 ### Sample app
 [[https://github.com/sonixlabs/scirocco-cloud-support/releases/download/v1.0/simplewebtest.apk]]
