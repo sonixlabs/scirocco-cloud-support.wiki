@@ -1,12 +1,18 @@
 ## Appium
 
+[Appium](http://appium.io)はモバイルアプリ(Android/iOSなどのネイティブ・Web・ハイブリッドアプリ)を対象としたオープンソースのテスト自動化フレームワークです。
+
+複数のプログラミング言語向けにAPIが提供されており、使い慣れた言語でテストコードを記述することができます。
+
+APIは[Selenium WebDriver](http://www.storklab.com/seleniumhq.org/docs/03_webdriver.html)ベースとなっているため、WebDriverの知識を活用することができ、また他のWebDriverベースのライブラリへも比較的容易にコードを移植することが可能です。
+
 <!--
 ### バージョン
 ----
 #### ■バージョン1
 2015年5月までに作成されたテストクラスはすべてこちらになります。
 -->
-動作環境は以下の通りです。
+### 動作環境
 
 ```
 Appiumバージョン: 0.7.2
@@ -15,6 +21,8 @@ Javaバージョン: 6
 ```
 
 また、注意点として、Android4.4以上ではテストが動作しません。
+
+### リファレンス
 
 [PDFリファレンス](http://www.scirocco-cloud.com/ja/pdf/trying_to_test_appium_driver.pdf)
 
