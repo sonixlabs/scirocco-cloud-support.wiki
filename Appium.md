@@ -54,7 +54,7 @@ Javaバージョン: 7
 ### サンプルアプリ
 [simplewebtest](https://github.com/sonixlabs/scirocco-cloud-support/releases/download/v1.1/simplewebtest.apk)
 
-<!-- -->
+<!--
 
 ----
 
@@ -579,3 +579,5 @@ Appiumのドキュメントです。
 - [Selenium WebDriver Javadoc](http://selenium.googlecode.com/git/docs/api/java/org/openqa/selenium/WebDriver.html)
 
 Scirocco Cloud、Appium、Selendroidでの拡張部分以外のAPIについてはこちらをご参照ください。
+
+-->
