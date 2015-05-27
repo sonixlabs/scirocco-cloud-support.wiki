@@ -51,5 +51,5 @@ Javaバージョン: 7
 
 ----
 
-### Sample app
+### サンプルアプリ
 [simplewebtest](https://github.com/sonixlabs/scirocco-cloud-support/releases/download/v1.1/simplewebtest.apk)
