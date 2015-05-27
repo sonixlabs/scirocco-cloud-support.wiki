@@ -1,8 +1,4 @@
-## Appium
-
-----
-
-### 概要
+### Appium概要
 
 [Appium](http://appium.io)はモバイルアプリ(Android/iOSなどのネイティブ・Web・ハイブリッドアプリ)を対象としたオープンソースのテスト自動化フレームワークです。
 
@@ -14,6 +10,8 @@ APIは[Selenium WebDriver](http://www.storklab.com/seleniumhq.org/docs/03_webdri
 
 ### SciroccoCloudにおけるサポート状況
 前述の通りAppiumでは複数の言語に対応したAPIが提供されていますが、Scirocco Cloudでは、このうちJava向けのAPIをサポートしています。
+
+----
 
 <!--
 Scirocco Cloud上で提供しているAppiumは独自にバージョニングされており、それぞれ実行環境などが異なります。
