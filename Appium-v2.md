@@ -1,8 +1,4 @@
 
-<!--
-
-----
-
 # <a name="examples">サンプルコード</a>
 
 ## テストライブラリを指定してテストをAppiumを起動する
@@ -524,5 +520,3 @@ Appiumのドキュメントです。
 - [Selenium WebDriver Javadoc](http://selenium.googlecode.com/git/docs/api/java/org/openqa/selenium/WebDriver.html)
 
 Scirocco Cloud、Appium、Selendroidでの拡張部分以外のAPIについてはこちらをご参照ください。
-
--->
