@@ -31,7 +31,7 @@ Javaバージョン: 6
 また、注意点として、Android4.4以上ではテストが動作しません。
 
 
-#### リファレンス
+### リファレンス
 
 [PDFリファレンス](http://www.scirocco-cloud.com/ja/pdf/trying_to_test_appium_driver.pdf)
 
@@ -46,6 +46,9 @@ Javaバージョン: 7
 テスティングフレームワーク: JUnit4(4.11)
 ```
 
+### リファレンス
+
+[Appium v2 詳細情報]()
 
 ----
 
