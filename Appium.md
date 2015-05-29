@@ -48,7 +48,7 @@ Javaバージョン: 7
 
 ### リファレンス
 
-[Appium v2 詳細情報]()
+[Appium v2 詳細情報](https://github.com/sonixlabs/scirocco-cloud-support/wiki/Appium-v2)
 
 ----
 
