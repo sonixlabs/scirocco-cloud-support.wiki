@@ -1,10 +1,10 @@
-# Appium v2 詳細情報
+# Appium v2
 
-- [サンプルコード](#examples)
+- [Examples](#examples)
 - [Class Reference](#page_class_reference)
 - [Links](#page_links)
 
-# <a name="examples">サンプルコード</a>
+# <a name="examples">Examples</a>
 
 ## テストライブラリを指定してテストをAppiumを起動する
 
