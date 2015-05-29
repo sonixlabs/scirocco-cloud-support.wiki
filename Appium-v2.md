@@ -1,10 +1,10 @@
 # Appium v2 References
 
-- [Examples](#examples)
+- [Sample Code](#sample_code)
 - [Class Reference](#page_class_reference)
 - [Links](#page_links)
 
-# <a name="examples">Examples</a>
+# <a name="sample_code">Sample Code</a>
 
 ## テストライブラリを指定してテストをAppiumを起動する
 
