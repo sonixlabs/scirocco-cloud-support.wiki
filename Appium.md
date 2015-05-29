@@ -17,7 +17,10 @@ Scirocco Cloud上で提供しているAppiumは独自にバージョニングさ
 
 ## バージョン
 
-### v1
+- [v1](#appium_v1)
+- [v2](#appium_v2)
+
+## <a name="appium_v1">v1</a>
 2015年5月までに作成されたテストクラスはすべてこちらになります。
 
 ### 動作環境
@@ -36,7 +39,7 @@ Javaバージョン: 6
 [PDFリファレンス](http://www.scirocco-cloud.com/ja/pdf/trying_to_test_appium_driver.pdf)
 
 
-## v2
+## <a name="appium_v2">v2</a>
 テストクラス作成のダイアログからバージョン2を選択したときに作成されます。
 動作環境は以下の通りです。
 
