@@ -1,5 +1,7 @@
+# Appium v2 詳細情報
+
 - [サンプルコード](#examples)
-- [ClassReference](#page_class_reference)
+- [Class Reference](#page_class_reference)
 - [Links](#page_links)
 
 # <a name="examples">サンプルコード</a>
