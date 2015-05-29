@@ -1,4 +1,4 @@
-# Appium v2
+# Appium v2 References
 
 - [Examples](#examples)
 - [Class Reference](#page_class_reference)
