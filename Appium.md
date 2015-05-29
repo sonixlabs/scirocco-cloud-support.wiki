@@ -11,16 +11,15 @@ APIは[Selenium WebDriver](http://www.storklab.com/seleniumhq.org/docs/03_webdri
 ### SciroccoCloudにおけるサポート状況
 前述の通りAppiumでは複数の言語に対応したAPIが提供されていますが、Scirocco Cloudでは、このうちJava向けのAPIをサポートしています。
 
-----
-
-<!--
 Scirocco Cloud上で提供しているAppiumは独自にバージョニングされており、それぞれ実行環境などが異なります。
 
-### バージョン
 ----
-#### ■バージョン1
+
+## バージョン
+
+### v1
 2015年5月までに作成されたテストクラスはすべてこちらになります。
--->
+
 ### 動作環境
 
 ```
@@ -31,14 +30,13 @@ Javaバージョン: 6
 
 また、注意点として、Android4.4以上ではテストが動作しません。
 
-----
 
-### リファレンス
+#### リファレンス
 
 [PDFリファレンス](http://www.scirocco-cloud.com/ja/pdf/trying_to_test_appium_driver.pdf)
 
 
-#### ■バージョン2
+## v2
 テストクラス作成のダイアログからバージョン2を選択したときに作成されます。
 動作環境は以下の通りです。
 
