@@ -1,3 +1,6 @@
+- [サンプルコード](#examples)
+- [ClassReference](#page_class_reference)
+- [Links](#page_links)
 
 # <a name="examples">サンプルコード</a>
 
@@ -496,7 +499,7 @@ Automation.APPIUM.toString(); // "Appium"
 
 ----
 
-# <a name="page_links">参考情報</a>
+# <a name="page_links">Links</a>
 Scirocco Cloudで独自に実装している機能もありますが、基本的にはAppiumを直に利用する場合と変わりありません。  
 テストコードの作成にあたっては下記のリンクが参考になるかと思います。
 
