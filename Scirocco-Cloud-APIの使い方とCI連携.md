@@ -28,7 +28,7 @@
 * 上記のサーバに[scirocco-rb](https://github.com/sonixlabs/scirocco-rb)をインストールします。
 
 ~~~
-$ gem install scirocco -v 0.1.3
+$ gem install scirocco -v 0.1.4
 ~~~
 
 ### Jenkinsの設定
