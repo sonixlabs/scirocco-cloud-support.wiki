@@ -20,13 +20,6 @@
 
 ![tests](images/scirocco-cloud-api/tests.png)
 
-## テスト対象の端末のID(device_id)を調べる
-
-1. [Scirocco API](https://www.scirocco-cloud.com/swagger) > devices > GET /api/v1/devicesを開きます。
-1. api_key,project_idを指定して「Try it out!」 ボタンを押下すると、端末の一覧が表示されます。
-
-![devices](images/scirocco-cloud-api/devices.png)
-
 ## Jenkinsからapkのアップロードとテストの実行をする
 
 ### Jenkinsサーバの用意
@@ -35,7 +28,7 @@
 * 上記のサーバに[scirocco-rb](https://github.com/sonixlabs/scirocco-rb)をインストールします。
 
 ~~~
-$ gem install scirocco -v 0.1.2
+$ gem install scirocco -v 0.1.3
 ~~~
 
 ### Jenkinsの設定
@@ -50,16 +43,24 @@ API_KEY=XXXXX
 PROJECT_ID=XXX
 APP_PATH=./MainActivity.apk
 TEST_CLASS_ID=XXX
-DEVICE_ID=XXXXXXXXX
+
+# Set available device id
+DEVICE_ID=`scirocco get_device_id --project-id=$PROJECT_ID --status=available --api-key=$API_KEY`
+if [ -n "$DEVICE_ID" ]; then
+  # When available device is not found, set not available device id
+  DEVICE_ID=`scirocco get_device_id --project-id=$PROJECT_ID --api-key=$API_KEY`
+fi
 
 # Upload apk
-scirocco upload_app $PROJECT_ID $APP_PATH --api-key $API_KEY
+scirocco upload_app --project-id=$PROJECT_ID --app-path=$APP_PATH --api-key=$API_KEY
+
+# Get device_id
+scirocco get_device_id --project-id=$PROJECT_ID --status=available --api-key=$API_KEY
 
 # Do the test
-scirocco run_test $TEST_CLASS_ID $DEVICE_ID --poll --api-key $API_KEY
+scirocco run_test --test-class-id=$TEST_CLASS_ID --device-id=$DEVICE_ID --poll --api-key=$API_KEY
 ~~~
 
-![jenkins_job](images/scirocco-cloud-api/jenkins_job.png)
 
 * 設定を保存します。
 * ビルドの実行を行い、コンソール出力で結果を確認してください。
