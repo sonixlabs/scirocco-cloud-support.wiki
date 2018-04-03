@@ -1,8 +1,1 @@
-TODO
-
-# 動作環境
-
-- Mac OS X
-- Windows
-
-## セットアップ
+https://bitbucket.org/sonixasia/scirocco-cloud/wiki/ADB%E6%8E%A5%E7%B6%9A%E6%A9%9F%E8%83%BD%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9
