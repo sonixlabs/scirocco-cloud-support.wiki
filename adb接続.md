@@ -13,8 +13,8 @@
 ## セットアップ
 
 1. `adb`をインストールし、PATHを通します。
-    * 参考: [ADBコマンド導入の方法](https://qiita.com/hikaru__m/items/15baae425b6fad25da05)v
-1. [リリースページ](https://github.com/sonixlabs/scirocco-go/releases)から最新の`scirocco-go`をダウンロードします。
+    * 参考: [ADBコマンド導入の方法](https://qiita.com/hikaru__m/items/15baae425b6fad25da05)
+1. [リリースページ](https://github.com/sonixlabs/scirocco-go/releases)から最新の`scirocco-go`をダウンロードし、解凍します。
 1. [APIKeyページ](https://www.scirocco-cloud.com/users/api_key)で、SciroccoCloudのAPIキーを作成します。
 1. ターミナルを開き、環境変数`SCIROCCO_APIKEY`に上記2で作成したAPIキーをセットします。
 
