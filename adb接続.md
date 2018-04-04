@@ -18,11 +18,11 @@
 1. [APIKeyページ](https://www.scirocco-cloud.com/users/api_key)で、SciroccoCloudのAPIキーを作成します。
 1. ターミナルを開き、環境変数`SCIROCCO_APIKEY`に上記2で作成したAPIキーをセットします。
 
-```
-# Mac, Linuxの場合
+```sh
+[Mac, Linuxの場合]
 $ export SCIROCCO_APIKEY=<YOUR_APIKEY>
 
-# Windowsの場合
+[Windowsの場合]
 $ set SCIROCCO_APIKEY=<YOUR_APIKEY>
 ```
 
@@ -34,7 +34,7 @@ $ set SCIROCCO_APIKEY=<YOUR_APIKEY>
 
 ターミナルで以下のコマンドを実行し、端末の一覧を取得します。
     
-```
+```sh
 $ ./scirocco-go devices
 device_id	status		model
 427		available	Qua phone
@@ -43,7 +43,7 @@ device_id	status		model
 接続したい端末のdevice_idを指定して、端末にadb接続します。
 adb接続中はお客様の端末使用時間が消費されますのでご注意ください
 
-```
+```sh
 $ ./scirocco-go connect 427
 ...
 connected to localhost:8080
@@ -52,7 +52,7 @@ Device connection succeeded!. deviceName is 'localhost:8080'
 
 `adb devices`を実行し、先ほどadb接続した端末が表示されることを確認します。
 
-```
+```sh
 $ adb devices
 List of devices attached
 localhost:8080	device
@@ -60,7 +60,7 @@ localhost:8080	device
 
 利用が終わったら端末とのadb接続を切断します。
 
-```
+```sh
 $ ./scirocco-go disconnect
 disconnected everything
 ```
