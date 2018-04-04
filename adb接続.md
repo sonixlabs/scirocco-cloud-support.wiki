@@ -36,7 +36,7 @@ $ set SCIROCCO_APIKEY=<YOUR_APIKEY>
 ターミナルで以下のコマンドを実行し、端末の一覧を取得します。
     
 ```sh
-$ ./scirocco-go devices
+$ scirocco-go devices
 device_id	status		model
 427		available	Qua phone
 ```
@@ -45,7 +45,7 @@ device_id	status		model
 adb接続中はお客様の端末使用時間が消費されますのでご注意ください
 
 ```sh
-$ ./scirocco-go connect 427
+$ scirocco-go connect 427
 ...
 connected to localhost:8080
 Device connection succeeded!. deviceName is 'localhost:8080'
@@ -62,6 +62,6 @@ localhost:8080	device
 利用が終わったら端末とのadb接続を切断します。
 
 ```sh
-$ ./scirocco-go disconnect
+$ scirocco-go disconnect
 disconnected everything
 ```
