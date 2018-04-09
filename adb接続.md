@@ -42,7 +42,7 @@ device_id	status		model
 ```
     
 接続したい端末のdevice_idを指定して、端末にadb接続します。
-adb接続中はお客様の端末使用時間が消費されますのでご注意ください
+**adb接続中はお客様の端末使用時間が消費されますのでご注意ください**
 
 ```sh
 $ scirocco-go connect 427
