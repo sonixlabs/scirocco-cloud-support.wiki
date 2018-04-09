@@ -47,8 +47,8 @@ adb接続中はお客様の端末使用時間が消費されますのでご注�
 ```sh
 $ scirocco-go connect 427
 ...
-connected to localhost:8080
-Device connection succeeded!. deviceName is 'localhost:8080'
+connected to 127.0.0.1:8080
+Device connection succeeded!. deviceName is '127.0.0.1:8080'
 ```
 
 `adb devices`を実行し、先ほどadb接続した端末が表示されることを確認します。
@@ -56,7 +56,7 @@ Device connection succeeded!. deviceName is 'localhost:8080'
 ```sh
 $ adb devices
 List of devices attached
-localhost:8080	device
+127.0.0.1:8080	device
 ```
 
 利用が終わったら端末とのadb接続を切断します。
