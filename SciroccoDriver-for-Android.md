@@ -110,18 +110,22 @@ touch("* marked:'Save'")
 ## Web Applicationのテスト
 
 ~~~
-# WebViewアプリを起動します
+# WebViewアプリを起動
 start_web_test_server_in_background
+open_uri('https://www.amazon.com/')
 
-# WebViewでgoogleサイトを開く
-open_uri "http://www.google.com"
-
-# テキストボックスに"calabash-android"と入力
-set_text "webView css:'#lst-ib'", "calabash-android"
+# テキストボックスに"本"と入力
+touch("webView css:'#nav-search-keywords'")
 sleep 1
+type("book")
+sleep 3
 
 # 検索ボタンをクリック
-touch "webView css:'#tsbb'"
+touch("webView css:'.nav-search-submit'")
+sleep 5
+
+# スクリーンショットを取得
+screenshot
 ~~~
 
 
