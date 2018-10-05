@@ -113,18 +113,18 @@ touch("* marked:'Save'")
 # WebViewアプリを起動
 start_web_test_server_in_background
 
-# URLを開く
-open_uri('https://www.amazon.com/')
+# urlを開く
+open_uri('https://m.yahoo.co.jp/')
+sleep 2
 
-# テキストボックスに"book"と入力
-touch("webView css:'#nav-search-keywords'")
-sleep 1
-type("book")
-sleep 3
+# テキストボックスに"scirocco cloud"と入力
+touch("webview css:'*' nodeName:'INPUT'")
+type("scirocco cloud")
+sleep 2
 
-# 検索ボタンをクリック
-touch("webView css:'.nav-search-submit'")
-sleep 5
+# 検索ボタンを押下
+touch("webview css:'[type=submit]'")
+sleep 2
 
 # スクリーンショットを取得
 screenshot
