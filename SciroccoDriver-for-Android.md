@@ -116,7 +116,7 @@ start_web_test_server_in_background
 # URLを開く
 open_uri('https://www.amazon.com/')
 
-# テキストボックスに"本"と入力
+# テキストボックスに"book"と入力
 touch("webView css:'#nav-search-keywords'")
 sleep 1
 type("book")
