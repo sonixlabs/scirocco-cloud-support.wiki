@@ -112,6 +112,8 @@ touch("* marked:'Save'")
 ~~~
 # WebViewアプリを起動
 start_web_test_server_in_background
+
+# URLを開く
 open_uri('https://www.amazon.com/')
 
 # テキストボックスに"本"と入力
